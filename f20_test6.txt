@@ -1,0 +1,46 @@
+Files in notes app: 
+
+1. main.jsx
+2. app.jsx
+3. notes.jsx
+4. protected.jsx
+5. session.jsx
+6. signin.jsx
+7. signup.jsx
+8. supabaseClient.js
+9. useAuthStore.js
+10. useNotesStore.js
+
+describe what is need of those files:
+
+1. main.jsx: Routes Setup
+2. app.jsx: dashboard
+3. signin.jsx: Login Page
+4. signup.jsx: Signup Page
+5. session.jsx: Session Manager
+6. protected.jsx: Route Guard
+7. notes.jsx: Note ui 
+8. supabaseClient.js: Database Connector
+9. useAuthStore.js: Auth State
+10. useNotesStore.js: Notes Editor like add,update.
+
+Describe what is written there in each file:
+
+1. main.jsx: It defines all the URL paths and decides which page to show.
+2. app.jsx: It is the main dashboard layout that shows the user name, logout button.
+3. signin.jsx: It has the login form and sends user credentials to Supabase.
+4. signup.jsx: It has the registration form to create a new user account.
+5. session.jsx: It keeps the data after refreshing.
+6. protected.jsx: It checks if the user is logged in before showing pages.
+7. notes.jsx: It show notes on display.
+8. supabaseClient.js: It stores the Supabase URL and API keys to connect to the database.
+9. useAuthStore.js: It stores the user's login status and details globally.
+10. useNotesStore.js: It provides the options to create, edit, and view a single note.
+
+Flow of app:
+ 
+main.jsx starts app and routes pages -> supabaseClient.js connects DB -> 
+app.jsx dashboard -> session.jsx checks login -> 
+useAuthStore.js stores auth state -> 
+signin/signup.jsx handles login -> protected.jsx secures routes -> 
+useNotesStore.js stores notes -> home/notes.jsx shows UI.
